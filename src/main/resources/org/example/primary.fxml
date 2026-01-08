@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane fx:id="borderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.PrimaryController">
+   <bottom>
+      <ButtonBar fx:id="bottonBar" prefHeight="40.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+        <buttons>
+          <Button fx:id="newButton" mnemonicParsing="false" onAction="#handleNew" text="New" />
+            <Button fx:id="updateButton" mnemonicParsing="false" onAction="#handleUpdate" text="Update" />
+            <Button fx:id="deleteButton" mnemonicParsing="false" onAction="#handleDelete" text="Delete" />
+            <Button fx:id="firstButton" mnemonicParsing="false" onAction="#handleFirst" text="First" />
+            <Button fx:id="nextButton" mnemonicParsing="false" onAction="#handleNext" text="Next" />
+            <Button fx:id="previousButton" mnemonicParsing="false" onAction="#handlePrevious" text="Previous" />
+            <Button fx:id="lastButton" mnemonicParsing="false" onAction="#handleLast" text="Last" />
+        </buttons>
+         <padding>
+            <Insets right="40.0" />
+         </padding>
+      </ButtonBar>
+   </bottom>
+   <top>
+      <Label fx:id="titleLabel" prefHeight="89.0" prefWidth="580.0" text="Person Details" textAlignment="CENTER" BorderPane.alignment="CENTER">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+   </top>
+   <center>
+      <FlowPane fx:id="flowPane" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="idLabel" contentDisplay="CENTER" prefHeight="20.0" prefWidth="128.0" text="ID">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin>
+            </Label>
+            <TextField fx:id="idField" editable="false" prefHeight="30.0" prefWidth="438.0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin></TextField>
+            <Label fx:id="firstNameLabel" prefHeight="18.0" prefWidth="128.0" text="First Name">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin></Label>
+            <TextField fx:id="firstNameField" editable="false" layoutX="140.0" layoutY="10.0" prefHeight="30.0" prefWidth="438.0">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+            <Label fx:id="middleNameLabel" layoutX="10.0" layoutY="14.0" prefHeight="18.0" prefWidth="129.0" text="Middle  Name">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <TextField fx:id="middleNameField" editable="false" layoutX="138.0" layoutY="36.0" prefHeight="26.0" prefWidth="435.0">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+            <Label fx:id="lastNameLabel" layoutX="10.0" layoutY="40.0" prefHeight="18.0" prefWidth="128.0" text="Last Name">
+               <font>
+                  <Font size="14.0" />
+               </font>
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin></Label>
+            <TextField fx:id="lastNameField" editable="false" layoutX="140.0" layoutY="63.0" prefHeight="26.0" prefWidth="437.0">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+            <Label fx:id="emailLabel" layoutX="10.0" layoutY="67.0" prefHeight="18.0" prefWidth="129.0" text="Email">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <TextField fx:id="emailField" editable="false" layoutX="138.0" layoutY="89.0" prefHeight="26.0" prefWidth="435.0">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+            <Label fx:id="phoneLabel" layoutX="10.0" layoutY="120.0" prefHeight="18.0" prefWidth="129.0" text="Phone">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" left="20.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <TextField fx:id="phoneField" editable="false" layoutX="140.0" layoutY="116.0" prefHeight="26.0" prefWidth="434.0">
+               <FlowPane.margin>
+                  <Insets bottom="10.0" />
+               </FlowPane.margin>
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+         </children>
+      </FlowPane>
+   </center>
+</BorderPane>
